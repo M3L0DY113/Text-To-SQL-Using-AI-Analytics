@@ -1,0 +1,57 @@
+company,location,industry,total_laid_off,percentage_laid_off,date,stage,country,funds_raised_millions
+Grab,Kuala Lumpur,Transportation,1000,0.11,6/20/2022,Post-IPO,Malaysia,10000
+Shopee,Kuala Lumpur,E-Commerce,500,0.08,9/15/2022,Post-IPO,Malaysia,4900
+Axiata,Kuala Lumpur,Telecommunications,350,0.07,3/10/2023,Post-IPO,Malaysia,NULL
+AirAsia,Kuala Lumpur,Transportation,800,0.12,11/3/2020,Post-IPO,Malaysia,NULL
+Maxis,Kuala Lumpur,Telecommunications,200,0.05,7/22/2022,Post-IPO,Malaysia,NULL
+PropertyGuru,Kuala Lumpur,Real Estate,120,0.09,2/14/2023,Post-IPO,Malaysia,520
+Carsome,Kuala Lumpur,Automotive,300,0.15,8/5/2022,Series E,Malaysia,695
+Lalamove,Kuala Lumpur,Logistics,150,0.06,10/18/2022,Post-IPO,Malaysia,1500
+Astro,Kuala Lumpur,Media,250,0.08,4/7/2023,Post-IPO,Malaysia,NULL
+iflix,Kuala Lumpur,Consumer,180,0.20,5/12/2020,Series C,Malaysia,300
+Fave,Kuala Lumpur,Fintech,80,0.18,3/25/2020,Series B,Malaysia,30
+Digi,Kuala Lumpur,Telecommunications,320,0.10,1/9/2023,Post-IPO,Malaysia,NULL
+Telekom Malaysia,Kuala Lumpur,Telecommunications,400,0.06,8/30/2022,Post-IPO,Malaysia,NULL
+Ninja Van,Kuala Lumpur,Logistics,200,0.07,11/22/2022,Series E,Malaysia,979
+BigPay,Kuala Lumpur,Fintech,90,0.22,6/1/2023,Series A,Malaysia,100
+CIMB,Kuala Lumpur,Finance,500,0.04,2/28/2023,Post-IPO,Malaysia,NULL
+Maybank,Kuala Lumpur,Finance,450,0.03,9/5/2022,Post-IPO,Malaysia,NULL
+Sunway,Kuala Lumpur,Real Estate,180,0.05,5/19/2022,Post-IPO,Malaysia,NULL
+Boost,Kuala Lumpur,Fintech,70,0.14,7/11/2023,Series B,Malaysia,75
+HelloGold,Kuala Lumpur,Fintech,40,0.30,4/3/2020,Series A,Malaysia,10
+GoGet,Kuala Lumpur,HR,35,0.20,6/15/2020,Series A,Malaysia,5
+iPay88,Kuala Lumpur,Fintech,55,0.12,10/4/2022,Acquired,Malaysia,NULL
+Presto,Penang,Fintech,60,0.16,3/8/2023,Series A,Malaysia,20
+Aerodyne,Kuala Lumpur,Aerospace,75,0.13,8/14/2022,Series B,Malaysia,30
+EcoWorld,Kuala Lumpur,Real Estate,130,0.06,1/20/2023,Post-IPO,Malaysia,NULL
+Setel,Kuala Lumpur,Consumer,50,0.11,9/27/2022,Series A,Malaysia,40
+Funding Societies,Kuala Lumpur,Fintech,65,0.09,5/3/2023,Series C,Malaysia,294
+StoreHub,Kuala Lumpur,Retail,45,0.15,2/7/2023,Series B,Malaysia,23
+Kakitangan,Kuala Lumpur,HR,30,0.18,7/19/2022,Series A,Malaysia,8
+Agmo Studio,Kuala Lumpur,Other,25,0.12,4/25/2023,Series A,Malaysia,5
+Kiple,Kuala Lumpur,Fintech,55,0.17,11/8/2022,Series B,Malaysia,35
+MOL Global,Kuala Lumpur,E-Commerce,90,0.14,6/22/2020,Post-IPO,Malaysia,NULL
+Astound Commerce,Kuala Lumpur,E-Commerce,70,0.10,1/30/2023,Unknown,Malaysia,NULL
+Carro,Kuala Lumpur,Automotive,110,0.09,10/12/2022,Series C,Malaysia,360
+Luno,Kuala Lumpur,Crypto,80,0.25,6/8/2022,Series C,Malaysia,14
+Tokenize,Kuala Lumpur,Crypto,30,0.20,11/15/2022,Series A,Malaysia,6
+Merchantrade,Kuala Lumpur,Fintech,60,0.08,3/14/2023,Unknown,Malaysia,NULL
+Zus Coffee,Kuala Lumpur,Food,40,0.06,8/2/2023,Series B,Malaysia,15
+Mr DIY,Kuala Lumpur,Retail,200,0.04,5/10/2023,Post-IPO,Malaysia,NULL
+Revenue Monster,Kuala Lumpur,Fintech,35,0.13,9/19/2022,Series A,Malaysia,7
+MHub,Kuala Lumpur,Real Estate,28,0.16,4/11/2023,Series A,Malaysia,5
+Allo,Kuala Lumpur,Telecommunications,150,0.18,2/1/2023,Series B,Malaysia,85
+Naluri,Kuala Lumpur,Healthcare,45,0.22,7/5/2023,Series A,Malaysia,12
+Solarvest,Kuala Lumpur,Energy,55,0.07,10/25/2022,Post-IPO,Malaysia,NULL
+GoPayz,Kuala Lumpur,Fintech,40,0.11,12/6/2022,Series A,Malaysia,18
+TheLorry,Kuala Lumpur,Logistics,65,0.14,3/22/2023,Series B,Malaysia,22
+Novatel,Penang,Other,120,0.09,6/13/2022,Post-IPO,Malaysia,NULL
+Kelington,Shah Alam,Other,80,0.08,1/17/2023,Post-IPO,Malaysia,NULL
+Speedhome,Kuala Lumpur,Real Estate,32,0.19,8/23/2022,Series A,Malaysia,6
+Supahands,Kuala Lumpur,Other,60,0.15,5/28/2020,Series B,Malaysia,10
+NULL,Johor Bahru,Logistics,100,NULL,11/30/2022,Series B,Malaysia,40
+Vseat,Kuala Lumpur,Consumer,20,NULL,2/9/2023,Seed,Malaysia,2
+Kaodim,Kuala Lumpur,Consumer,50,0.16,9/14/2021,Series B,Malaysia,8
+iPrice,Kuala Lumpur,E-Commerce,75,0.20,7/27/2022,Series B,Malaysia,18
+GoBiz,Kuala Lumpur,Retail,NULL,NULL,4/19/2023,Series A,Malaysia,12
+DocDoc,Kuala Lumpur,Healthcare,NULL,0.14,10/31/2022,Series B,Malaysia,27
