@@ -1,8 +1,8 @@
-#🤖 Text-to-SQL AI Data Analyst
+## 🤖 Text-to-SQL AI Data Analyst
 
 A Python-based AI analytics project built and run in Jupyter Notebook. I connected Groq's LLaMA3 model to a Malaysian layoffs dataset, allowing users to ask questions in plain English — the pipeline automatically converts them into SQL queries, validates them, executes them, and renders bar charts from the results.
 
-📦 Technologies
+## 📦 Technologies
 
 Python
 Jupyter Notebook
@@ -13,7 +13,7 @@ Pandas
 Matplotlib
 
 
-✨ Features
+## ✨ Features
 
 Text-to-SQL Engine: I type a plain English question — LLaMA3 converts it into a valid SQLite SELECT query automatically using schema-aware prompting.
 SQL Validation Layer: Every generated query goes through a second AI call that checks and corrects the SQL before it runs, reducing errors from bad model output.
@@ -30,7 +30,7 @@ I then added a second validation call that sends the generated SQL back to the A
 After confirming the core pipeline worked, I added Matplotlib auto-visualisation — detecting numeric columns in query results and plotting bar charts automatically.
 Finally, I built an interactive input loop so I could freely type any question and receive live results, and saved the database as a .db file for persistence.
 
-📚 What I Learned
+## 📚 What I Learned
 🔗 AI + SQL Integration:
 
 Designed schema-aware prompts that guide LLaMA3 to produce accurate SQLite queries consistently.
@@ -51,13 +51,28 @@ Learned the difference between in-memory databases (fast, session-only) and file
 
 Built a real-time Q&A input loop that handles empty inputs, exit commands, and continuous querying gracefully.
 
-Overall Growth:
+## Overall Growth:
 
 This project taught me how to connect AI to real data problems end-to-end — from cleaning raw data to building a reliable, validated AI pipeline that handles errors, corrects itself, and presents results clearly.
 
-▶️ Running the Project
+## 🚀 Example Questions
+
+- Which industry had the highest number of layoffs?
+
+- Show total layoffs by year.
+
+- Which companies conducted the most layoffs?
+
+- Compare layoffs between different states.
+
+The system automatically converts these questions into SQL, validates the queries, executes them, and visualizes the results.
+
+## ▶️ Running the Project
 
 Clone or download the repository.
+
 Run pip install pandas groq langchain langchain-groq matplotlib to install dependencies.
+
 Add your Groq API key into the notebook.
+
 Open TextToSQL.ipynb in Jupyter Notebook and run all cells.
