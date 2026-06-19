@@ -1,4 +1,5 @@
-🤖 Text-to-SQL AI Data Analyst
+#🤖 Text-to-SQL AI Data Analyst
+
 A Python-based AI analytics project built and run in Jupyter Notebook. I connected Groq's LLaMA3 model to a Malaysian layoffs dataset, allowing users to ask questions in plain English — the pipeline automatically converts them into SQL queries, validates them, executes them, and renders bar charts from the results.
 
 📦 Technologies
